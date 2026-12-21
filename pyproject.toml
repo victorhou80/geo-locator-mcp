@@ -1,0 +1,60 @@
+[project]
+name = "geo-locator-mcp"
+version = "0.3.0"
+description = "Unified MCP Server + Skill for global & Chinese maps: 14 POI providers, 4 street-view sources (incl. free KartaView & Baidu Panorama v2), road-network intersection topology, CRS conversion (WGS84/CGCS2000/GCJ02/BD09), and 15 platform deep-links."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "victorhou80" }]
+requires-python = ">=3.11"
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "maps",
+    "geolocation",
+    "osint",
+    "street-view",
+    "openstreetmap",
+    "overpass",
+    "baidu-maps",
+    "amap",
+    "google-maps",
+    "kartaview",
+    "mapillary",
+    "gis",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = [
+    "mcp[cli]>=1.6",
+    "httpx>=0.27",
+    "pillow>=10.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/victorhou80/geo-locator-mcp"
+Repository = "https://github.com/victorhou80/geo-locator-mcp"
+Issues = "https://github.com/victorhou80/geo-locator-mcp/issues"
+
+[project.scripts]
+geo-locator-mcp = "geo_locator_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geo_locator_mcp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

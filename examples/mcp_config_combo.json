@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "geo-locator": {
+      "command": "uvx",
+      "args": ["geo-locator-mcp"],
+      "env": {
+        "BAIDU_MAPS_AK": "${BAIDU_MAPS_AK}",
+        "AMAP_KEY": "${AMAP_KEY}",
+        "GOOGLE_MAPS_API_KEY": "${GOOGLE_MAPS_API_KEY}",
+        "MAPILLARY_TOKEN": "${MAPILLARY_TOKEN}"
+      }
+    },
+    "baidu-maps-official": {
+      "command": "uvx",
+      "args": ["mcp_server_baidu_maps"],
+      "env": {
+        "BAIDU_MAPS_API_KEY": "${BAIDU_MAPS_AK}"
+      }
+    },
+    "openstreetmap-community": {
+      "command": "npx",
+      "args": ["-y", "@cyanheads/openstreetmap-mcp-server"]
+    }
+  }
+}
