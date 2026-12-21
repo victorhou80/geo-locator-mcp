@@ -9,6 +9,8 @@
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
 [![MCP Ready](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://modelcontextprotocol.io/)
 
+![geo-locator-mcp banner](assets/social_banner.jpg)
+
 [**English**](README.md) | [**简体中文**](README_CN.md)
 
 </div>

@@ -8,6 +8,8 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
 
+![geo-locator-mcp banner](assets/social_banner.jpg)
+
 [**English**](README.md) | [**简体中文**](README_CN.md)
 
 </div>
