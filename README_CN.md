@@ -4,6 +4,7 @@
 
 **一套 MCP 统一适配全球与中国 14 个 POI 源、4 个街景图像源（含免 Key 的 KartaView + 百度全景静态图 v2）、路网交叉口拓扑分析、WGS84/CGCS2000/GCJ02/BD09 自动纠偏，以及 15 个地图平台一键跳转链接。**
 
+[![PyPI version](https://img.shields.io/pypi/v/geo-locator-mcp.svg)](https://pypi.org/project/geo-locator-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
@@ -52,22 +53,20 @@
 | **Naver Cloud** | 韩国 | WGS-84 | ✅ Geocoding v2 | — | ✅ | `NAVER_CLIENT_ID` + `NAVER_CLIENT_SECRET` |
 | **Apple Maps** | 全球 | WGS-84 | — | — | ✅ | 无需 Key |
 
-## 快速接入（免 clone 一行配置）
+## 快速接入（PyPI 一行 `uvx` 配置）
 
 ```json
 {
   "mcpServers": {
     "geo-locator": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/victorhou80/geo-locator-mcp.git",
-        "geo-locator-mcp"
-      ]
+      "args": ["geo-locator-mcp"]
     }
   }
 }
 ```
+
+也可以直接 `pip install geo-locator-mcp`。
 
 需要填写国内或海外商业地图 API Key 时，参考 [`.env.example`](.env.example) 填入对应环境变量即可。
 

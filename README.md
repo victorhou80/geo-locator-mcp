@@ -4,6 +4,7 @@
 
 **One MCP server for 14 POI providers, 4 street-view sources (2 free / no API key), road-network intersection topology, automatic China CRS conversion, and 15 map deep-links.**
 
+[![PyPI version](https://img.shields.io/pypi/v/geo-locator-mcp.svg)](https://pypi.org/project/geo-locator-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
@@ -72,20 +73,21 @@ Most map MCP servers wrap a single vendor. Real-world geolocation and OSINT work
 
 ## Quick Start
 
-### Option 1: Install from GitHub with `uvx` (zero clone needed)
+### Option 1: One-line `uvx` (recommended)
 ```json
 {
   "mcpServers": {
     "geo-locator": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/victorhou80/geo-locator-mcp.git",
-        "geo-locator-mcp"
-      ]
+      "args": ["geo-locator-mcp"]
     }
   }
 }
+```
+
+Or install from PyPI / GitHub:
+```bash
+pip install geo-locator-mcp
 ```
 
 ### Option 2: Run locally
