@@ -5,6 +5,7 @@
 **一套 MCP 统一适配全球与中国 14 个 POI 源、4 个街景图像源（含免 Key 的 KartaView + 百度全景静态图 v2）、路网交叉口拓扑分析、WGS84/CGCS2000/GCJ02/BD09 自动纠偏，以及 15 个地图平台一键跳转链接。**
 
 [![PyPI version](https://img.shields.io/pypi/v/geo-locator-mcp.svg)](https://pypi.org/project/geo-locator-mcp/)
+[![Glama MCP server](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)

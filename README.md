@@ -5,6 +5,7 @@
 **One MCP server for 14 POI providers, 4 street-view sources (2 free / no API key), road-network intersection topology, automatic China CRS conversion, and 15 map deep-links.**
 
 [![PyPI version](https://img.shields.io/pypi/v/geo-locator-mcp.svg)](https://pypi.org/project/geo-locator-mcp/)
+[![Glama MCP server](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
@@ -127,6 +128,14 @@ See [`examples/mcp_config.json`](examples/mcp_config.json) and [`examples/mcp_co
 
 ## Reusable Geolocation Skill
 Copy [`skill/geo-locator/SKILL.md`](skill/geo-locator/SKILL.md) into your agent's skills directory to enforce a disciplined **funnel workflow**: extract objective visual clues → narrow candidates via POI/landmarks → filter road intersections → verify with street-view grids → report honest confidence levels (never hallucinate addresses).
+
+---
+
+## Glama MCP Listing
+
+Browse tools, check the quality score, or try `geo-locator-mcp` online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server listing](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp).
+
+[![geo-locator-mcp MCP server](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp/badges/card.svg)](https://glama.ai/mcp/servers/victorhou80/geo-locator-mcp)
 
 ---
 
