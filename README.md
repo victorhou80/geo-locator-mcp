@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.victorhou80/geo-locator-mcp -->
 <div align="center">
 
 # 🌍 geo-locator-mcp

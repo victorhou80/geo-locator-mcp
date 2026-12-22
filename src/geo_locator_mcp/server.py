@@ -55,7 +55,7 @@ def check_capabilities() -> str:
     """Check readiness of all POI providers, street-view providers, CRS, and deep-link platforms."""
     return _json(
         {
-            "version": "0.3.1",
+            "version": "0.3.2",
             "coordinate_systems": ["WGS84 (CGCS2000)", "GCJ02", "BD09"],
             "osm_free": {
                 "enabled": True,

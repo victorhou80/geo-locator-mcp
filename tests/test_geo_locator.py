@@ -122,7 +122,7 @@ def test_build_contact_sheet(tmp_path: Path):
 
 def test_server_check_capabilities_and_convert():
     caps = json.loads(server.check_capabilities())
-    assert caps["version"] == "0.3.1"
+    assert caps["version"] == "0.3.2"
     assert caps["osm_free"]["enabled"] is True
     assert set(caps["poi_providers"].keys()) == {
         "osm", "baidu", "amap", "tencent", "tianditu", "google", "mapbox",

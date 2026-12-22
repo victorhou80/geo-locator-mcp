@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.victorhou80/geo-locator-mcp",
+  "title": "geo-locator-mcp",
+  "version": "0.3.2",
+  "description": "Unified MCP for 14 map APIs, 4 street-view sources (free KartaView), and China CRS conversion.",
+  "websiteUrl": "https://github.com/victorhou80/geo-locator-mcp",
+  "repository": {
+    "url": "https://github.com/victorhou80/geo-locator-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "geo-locator-mcp",
+      "version": "0.3.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

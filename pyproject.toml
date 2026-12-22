@@ -1,6 +1,6 @@
 [project]
 name = "geo-locator-mcp"
-version = "0.3.1"
+version = "0.3.2"
 description = "Unified MCP Server + Skill for global & Chinese maps: 14 POI providers, 4 street-view sources (incl. free KartaView & Baidu Panorama v2), road-network intersection topology, CRS conversion (WGS84/CGCS2000/GCJ02/BD09), and 15 platform deep-links."
 readme = "README.md"
 license = { text = "MIT" }
