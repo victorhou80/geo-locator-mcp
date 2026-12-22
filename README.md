@@ -11,6 +11,8 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-green.svg)](https://www.python.org/)
 [![CI](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhou80/geo-locator-mcp/actions/workflows/ci.yml)
 [![MCP Ready](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://modelcontextprotocol.io/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-victorhou80-geo-locator-mcp-fc1e5cf7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-victorhou80-geo-locator-mcp-fc1e5cf7)
+
 
 ![geo-locator-mcp banner](assets/social_banner.jpg)
 
